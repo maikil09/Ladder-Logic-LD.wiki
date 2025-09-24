@@ -183,5 +183,8 @@ Con este mape pude programar las entradas para pasar el código de OPEN PLC al a
 |                   | D10 | `%QW0.1` |
 |                   | D11 | `%QW0.2` |
 
+> **Referencia de imagen:** [OpenPLC Project – Arduino Pin Mapping](https://openplcproject.github.io/runtime/arduino/)
+
+
 
 
