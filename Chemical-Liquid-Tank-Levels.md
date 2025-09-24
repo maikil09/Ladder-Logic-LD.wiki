@@ -4,4 +4,12 @@ Para este trabajo se simularon los sensores con un DIP Switch en el que cada una
 
 El control automático de niveles en tanques es muy importante en la industria porque ayuda a garantizar que los procesos sean seguros y eficientes. Con este tipo de sistemas se evita que los tanques se desborden o se queden vacíos, lo que podría causar pérdidas de producto, riesgos para los trabajadores y daños en los equipos. Además, permite ahorrar energía y reducir el desgaste de las bombas al encenderse solo cuando es necesario, manteniendo la producción más estable y confiable. También facilita que las empresas cumplan con normas de seguridad y calidad, al mismo tiempo que hace más fácil detectar y resolver fallas sin detener toda la operación.
 
+## Entradas y Salidas 
+
+**Entradas(Sensores):**  
+Las entradas están definidas para recibir una señal digital es decir 1(Activo) y 0(No Activo)
+
+- **B1** = Es el sensor que indica que el nivel del tanque es bajo
+- B2 = Es el sensor que indica que el nivel del tanque es medio
+- B3 = Es el sensor que indica que el nivel del taque es alto
 
