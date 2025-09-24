@@ -130,3 +130,58 @@ En este sistema, el indicador Error (H5) se enciende cuando la lectura de los se
 <p align="center">
 <img width="642" height="493" alt="image" src="https://github.com/user-attachments/assets/ecb78b92-acab-4d3a-a1ba-e790f721c2b2" />
 </p>
+
+## Implementación física con Arduino y OpenPLC
+
+### Materiales
+
+- 1 Arduino UNO
+- 1 DIP switch de 6 posiciones donde use solo las primeras tres posiciones para simular B1, B2 y B3 
+- 5 LEDs para los actuadores H4/H2/H1/H3/H5
+- 5 Resistencias 220 Ω para los leds
+- Protoboard y Jumpers macho–macho
+
+### Lógica definida en Open PLC
+En OpenPLC definimos las variables BOOL y las direcciones IEC. Las entradas/salidas quedaron de la siguiente manera:
+
+<p align="center">
+<img width="854" height="214" alt="image" src="https://github.com/user-attachments/assets/367ec7a3-48f9-4c73-9e54-b6ec64700ed9" />
+</p>
+
+
+### Mapa de pines 
+
+OpenPLC expone las entradas y salidas del **Arduino UNO** con direcciones IEC.  
+- Las **entradas digitales** van de `%IX0.0` a `%IX0.4` en los pines **D2–D6**.  
+- Las **salidas digitales** van de `%QX0.0` a `%QX0.3` en los pines **D7, D8, D12 y D13**.  
+- Las **entradas analógicas** A0–A5 se leen como `%IW0.0`–`%IW0.5`.  
+- Las **salidas analógicas/PWM** están en **D9–D11** como `%QW0.0`–`%QW0.2`.  
+
+Con este mape pude programar las entradas para pasar el código de OPEN PLC al arduino
+
+
+#### Mapa oficial
+
+| Grupo             | Pin Arduino | OpenPLC I/O |
+|-------------------|:-----------:|-------------|
+| **Digital Inputs**  | D2  | `%IX0.0` |
+|                   | D3  | `%IX0.1` |
+|                   | D4  | `%IX0.2` |
+|                   | D5  | `%IX0.3` |
+|                   | D6  | `%IX0.4` |
+| **Digital Outputs** | D7  | `%QX0.0` |
+|                   | D8  | `%QX0.1` |
+|                   | D12 | `%QX0.2` |
+|                   | D13 | `%QX0.3` |
+| **Analog Inputs**   | A0  | `%IW0.0` |
+|                   | A1  | `%IW0.1` |
+|                   | A2  | `%IW0.2` |
+|                   | A3  | `%IW0.3` |
+|                   | A4  | `%IW0.4` |
+|                   | A5  | `%IW0.5` |
+| **Analog Outputs**  | D9  | `%QW0.0` |
+|                   | D10 | `%QW0.1` |
+|                   | D11 | `%QW0.2` |
+
+
+
