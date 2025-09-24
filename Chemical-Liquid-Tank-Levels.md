@@ -93,3 +93,6 @@ Se enciende cuando aparece una combinación imposible como:
 
 ### Diseño del HMI (Human-Machine Interface)
 
+El HMI fue diseñado para mostrar de manera sencilla el estado del tanque a través de bombillos indicadores de colores. Cada bombillo corresponde a una condición específica: Vacío (blanco), Muy Bajo (azul), Correcto (verde), Muy Alto (amarillo) y Error (rojo). De esta forma, el usuario puede identificar rápidamente en qué nivel se encuentra el tanque o si existe alguna falla en los sensores. Además, se usaron botones que representan los sensores simulados con un DIP switch, lo que facilita la interacción y comprobación del sistema en tiempo real.
+
+#### Diseño del HMI cuando el tanque esta **vacío**
