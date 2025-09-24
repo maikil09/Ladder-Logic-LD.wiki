@@ -70,11 +70,23 @@ Se enciende cuando solo el sensor de abajo (B1) está activo y los otros dos no 
 #### Diagrama Ladder para la salida H3 **(Nivel Muy Alto)*
 Se enciende cuando los tres sensores están activos (B1=1, B2=1, B3=1).
 
+<p align="center">
+<img width="613" height="275" alt="image" src="https://github.com/user-attachments/assets/41e5032a-1a4e-4933-922f-43b3ce3fc0b7" />
+</p>
+
 #### Diagrama Ladder para la salida H4 **(Vacío)**
 Se enciende cuando ningún sensor marca nivel (B1=0, B2=0, B3=0).
+
+<p align="center">
+<img width="581" height="259" alt="image" src="https://github.com/user-attachments/assets/8d778248-1ee4-4bf6-b36b-96b69d2e71cf" />
+</p>
 
 #### Diagrama Ladder para la salida H5 **(Error)**
 Se enciende cuando aparece una combinación imposible como:
 - B2=1 pero B1=0,
 - B3=1 con B2=0,
 - B3=1 con B1=0
+
+<p align="center">
+<img width="584" height="271" alt="image" src="https://github.com/user-attachments/assets/5d9f11c0-4a6e-47b2-a467-5a64cbb277f9" />
+</p>
