@@ -121,6 +121,8 @@ El HMI fue diseñado para mostrar de manera sencilla el estado del tanque a trav
 
 #### Diseño del HMI cuando el tanque esta en nivel **Error**
 
+En este sistema, el indicador Error (H5) se enciende cuando la lectura de los sensores no corresponde a una situación real del tanque; es decir, cuando aparece una combinación imposible. Por ejemplo, que el sensor alto (B3) marque “encendido” mientras el medio (B2) o el bajo (B1) están “apagados”, o que B2 esté encendido y B1 apagado.
+
 <p align="center">
 <img width="690" height="514" alt="image" src="https://github.com/user-attachments/assets/926b90c8-09a4-49fc-8d8a-cc99126ebae9" />
 </p>
