@@ -30,3 +30,6 @@ para el desarrollo de este trabajo se realizo lo siguiente:
 ### Tabla de Verdad
 El objetivo de construir las tablas de verdad es definir para cada combinación de los tres sensores (B1, B2, B3), qué bombillo debe encenderse (H1–H5) para indicar el estado del tanque (vacío, muy bajo, correcto, muy alto) y detectar combinaciones inválidas como “Error”. En otras palabras es el mapa que nos traduce las entradas y salidas y nos da las bases para continuar con el trabajo.
 
+<p align="center">
+  <img src="Tabla de verdad.png" alt="HMI Overview" width="500">
+</p>
