@@ -1,1 +1,32 @@
-Welcome to the Ladder-Logic-LD wiki!
+Este trabajo se centra en un sistema que automatiza el control de niveles en un tanque químico usando sensores de nivel (vacío, mínimo, alto) conectados a un PLC que ejecuta toda la lógica necesaria que lee a nuestros sensores y enciende los actuadores necesarios, con él objetivo de informar al usuario en que nivel se encuentra el tanque y informar si se encontró algún error en la lectura de los sensores. La HMI en CODESYS muestra el estado del tanque de acuerdo al estado en el que se encuentren los sensores.
+
+Para este trabajo se simularon los sensores con un DIP Switch en el que cada una de las entradas representa un sensor y para simular la PLC se uso un Arduino UNO.
+
+El control automático de niveles en tanques es muy importante en la industria porque ayuda a garantizar que los procesos sean seguros y eficientes. Con este tipo de sistemas se evita que los tanques se desborden o se queden vacíos, lo que podría causar pérdidas de producto, riesgos para los trabajadores y daños en los equipos. Además, permite ahorrar energía y reducir el desgaste de las bombas al encenderse solo cuando es necesario, manteniendo la producción más estable y confiable. También facilita que las empresas cumplan con normas de seguridad y calidad, al mismo tiempo que hace más fácil detectar y resolver fallas sin detener toda la operación.
+
+## Entradas y Salidas 
+
+**Entradas(Sensores):**  
+Las entradas están definidas para recibir una señal digital es decir 1(Activo) y 0(No Activo)
+
+- **B1** = Es el sensor que indica que el nivel del tanque es bajo
+- **B2** = Es el sensor que indica que el nivel del tanque es medio
+- **B3** = Es el sensor que indica que el nivel del taque es alto
+
+**Salidas(Actuadores):**  
+Al igual que las entradas, las salidas también son digitales es decir 1(Activo) y 0(No Activo) y en esta simulación están representadas por los bombillos led, uno por cada una de las posibles salidas.
+
+- **H1** = Esta salida activa(1) significa que el nivel del tanque es **Correcto**
+- **H2** = Esta salida activa(1) significa que el nivel del tanque es **Muy Bajo**
+- **H3** = Esta salida activa(1) significa que el nivel del tanque es **Muy Alto**
+- **H4** = Esta salida activa(1) significa que el tanque esta **Vacío**
+- **H5** = Esta salida activa(1) significa que hubo un **error** en alguno de los sensores.
+
+ 
+## Implementación y Diseño
+
+para el desarrollo de este trabajo se realizo lo siguiente:
+
+### Tabla de Verdad
+El objetivo de construir las tablas de verdad es definir para cada combinación de los tres sensores (B1, B2, B3), qué bombillo debe encenderse (H1–H5) para indicar el estado del tanque (vacío, muy bajo, correcto, muy alto) y detectar combinaciones inválidas como “Error”. En otras palabras es el mapa que nos traduce las entradas y salidas y nos da las bases para continuar con el trabajo.
+
