@@ -90,3 +90,6 @@ Se enciende cuando aparece una combinación imposible como:
 <p align="center">
 <img width="584" height="271" alt="image" src="https://github.com/user-attachments/assets/5d9f11c0-4a6e-47b2-a467-5a64cbb277f9" />
 </p>
+
+### Diseño del HMI (Human-Machine Interface)
+
