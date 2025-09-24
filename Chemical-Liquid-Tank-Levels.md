@@ -50,3 +50,7 @@ El circuito como ya lo vimos cuenta con 3 entradas y 5 salidas, donde la lógica
 
 El diagrama Ladder es la forma en la que llevamos al programa la lógica que definimos con la tabla de verdad y el circuito. Se parece a un plano eléctrico con líneas y contactos, lo que lo hace fácil de leer y entender. En este caso nos permite mostrar de manera clara cuándo se debe encender cada bombillo según el estado de los sensores del tanque. De esta forma, todo lo que antes estaba en papel pasa a ser una programación que el PLC puede ejecutar y que podemos simular en CODESYS y en OpenPLC.
 
+
+<p align="center">
+<img width="640" height="289" alt="image" src="https://github.com/user-attachments/assets/9a6d7889-1a8a-4398-a777-eae9ef944b1a" />
+</p>
