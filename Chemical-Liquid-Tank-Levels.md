@@ -96,3 +96,35 @@ Se enciende cuando aparece una combinación imposible como:
 El HMI fue diseñado para mostrar de manera sencilla el estado del tanque a través de bombillos indicadores de colores. Cada bombillo corresponde a una condición específica: Vacío (blanco), Muy Bajo (azul), Correcto (verde), Muy Alto (amarillo) y Error (rojo). De esta forma, el usuario puede identificar rápidamente en qué nivel se encuentra el tanque o si existe alguna falla en los sensores. Además, se usaron botones que representan los sensores simulados con un DIP switch, lo que facilita la interacción y comprobación del sistema en tiempo real.
 
 #### Diseño del HMI cuando el tanque esta **vacío**
+
+<p align="center">
+<img width="684" height="502" alt="image" src="https://github.com/user-attachments/assets/7f42869c-6165-4c79-9e20-e91d0713b2b9" />
+</p>
+
+#### Diseño del HMI cuando el tanque esta en nivel **Muy Bajo**
+
+<p align="center">
+<img width="673" height="512" alt="image" src="https://github.com/user-attachments/assets/cac63019-5a46-4f29-82d6-714d7b4b5e3e" />
+</p>
+
+#### Diseño del HMI cuando el tanque esta en nivel **Correcto**
+
+<p align="center">
+<img width="610" height="503" alt="image" src="https://github.com/user-attachments/assets/3c033173-51c7-462f-aeb7-303dbc27b7bb" />
+</p>
+
+#### Diseño del HMI cuando el tanque esta en nivel **Muy Alto**
+
+<p align="center">
+<img width="636" height="511" alt="image" src="https://github.com/user-attachments/assets/bb46ebdb-b4eb-457c-b1d8-b2417eb15742" />
+</p>
+
+#### Diseño del HMI cuando el tanque esta en nivel **Error**
+
+<p align="center">
+<img width="690" height="514" alt="image" src="https://github.com/user-attachments/assets/926b90c8-09a4-49fc-8d8a-cc99126ebae9" />
+</p>
+
+<p align="center">
+<img width="642" height="493" alt="image" src="https://github.com/user-attachments/assets/ecb78b92-acab-4d3a-a1ba-e790f721c2b2" />
+</p>
