@@ -10,6 +10,16 @@ El control automático de niveles en tanques es muy importante en la industria p
 Las entradas están definidas para recibir una señal digital es decir 1(Activo) y 0(No Activo)
 
 - **B1** = Es el sensor que indica que el nivel del tanque es bajo
-- B2 = Es el sensor que indica que el nivel del tanque es medio
-- B3 = Es el sensor que indica que el nivel del taque es alto
+- **B2** = Es el sensor que indica que el nivel del tanque es medio
+- **B3** = Es el sensor que indica que el nivel del taque es alto
+
+**Salidas(Actuadores):**  
+Al igual que las entradas, las salidas también son digitales es decir 1(Activo) y 0(No Activo) y en esta simulación están representadas por los bombillos led, uno por cada una de las posibles salidas.
+
+- **H1** = Esta salida activa(1) significa que el nivel del tanque es **Correcto**
+- **H2** = Esta salida activa(1) significa que el nivel del tanque es **Muy Bajo**
+- **H3** = Esta salida activa(1) significa que el nivel del tanque es **Muy Alto**
+- **H4** = Esta salida activa(1) significa que el tanque esta **Vacío**
+- **H5** = Esta salida activa(1) significa que hubo un **error** en alguno de los sensores.
+
 
