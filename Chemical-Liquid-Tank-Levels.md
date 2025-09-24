@@ -63,6 +63,10 @@ Se enciende cuando B1 y B2 están activos y B3 está apagado (B1=1, B2=1, B3=0).
 #### Diagrama Ladder para la salida H2 **(Nivel Muy Bajo)**
 Se enciende cuando solo el sensor de abajo (B1) está activo y los otros dos no (B1=1, B2=0, B3=0).
 
+<p align="center">
+<img width="611" height="266" alt="image" src="https://github.com/user-attachments/assets/c3fc2c13-3e6c-411c-9458-7fa993b6cba3" />
+</p>
+
 #### Diagrama Ladder para la salida H3 **(Nivel Muy Alto)*
 Se enciende cuando los tres sensores están activos (B1=1, B2=1, B3=1).
 
