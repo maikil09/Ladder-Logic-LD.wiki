@@ -33,3 +33,8 @@ El objetivo de construir las tablas de verdad es definir para cada combinación 
 <p align="center">
     <img width="843" height="227" alt="image" src="https://github.com/user-attachments/assets/21d396dc-35cb-4aac-a2a9-25573843c10e" />
 </p>
+
+
+### Circuito Lógico 
+
+Una ves se realizo la tabla de verdad se procedió a diseñar el respectivo circuito lógico que es otra pieza fundamental para el desarrollo de la logica ladder tanto en **Codesys** como en **Open PLC**
