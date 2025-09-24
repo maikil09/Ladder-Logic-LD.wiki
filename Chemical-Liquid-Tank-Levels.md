@@ -39,6 +39,7 @@ El objetivo de construir las tablas de verdad es definir para cada combinación 
 
 Una ves se realizo la tabla de verdad se procedió a diseñar el respectivo circuito lógico que es otra pieza fundamental para el desarrollo de la logica ladder tanto en **Codesys** como en **Open PLC**
 
+El circuito como ya lo vimos cuenta con 3 entradas y 5 salidas, donde la lógica para encender cada una mayormente es usando compuertas **AND** y **NOT** y para encender la salida de los errores si es necesario una compuerta **OR** ya que aquí debemos tener en cuenta que si el sensor de nivel alto esta encendido pero el de nivel bajo no es que hay algo mal y lo mismo pasa con el de nivel correcto.
 
 <p align="center">
 <img width="1024" height="792" alt="image" src="https://github.com/user-attachments/assets/c3862560-fc89-4fad-a140-7113877a2abc" />
