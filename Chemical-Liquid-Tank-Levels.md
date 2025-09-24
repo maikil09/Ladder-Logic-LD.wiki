@@ -22,4 +22,7 @@ Al igual que las entradas, las salidas también son digitales es decir 1(Activo)
 - **H4** = Esta salida activa(1) significa que el tanque esta **Vacío**
 - **H5** = Esta salida activa(1) significa que hubo un **error** en alguno de los sensores.
 
+ 
+**Implementación y Diseño:**
+
 
