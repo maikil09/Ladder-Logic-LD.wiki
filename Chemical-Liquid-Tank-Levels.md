@@ -1,0 +1,7 @@
+Este trabajo se centra en un sistema que automatiza el control de niveles en un tanque químico usando sensores de nivel (vacío, mínimo, alto) conectados a un PLC que ejecuta toda la lógica necesaria que lee a nuestros sensores y enciende los actuadores necesarios, con él objetivo de informar al usuario en que nivel se encuentra el tanque y informar si se encontró algún error en la lectura de los sensores. La HMI en CODESYS muestra el estado del tanque de acuerdo al estado en el que se encuentren los sensores.
+
+Para este trabajo se simularon los sensores con un DIP Switch en el que cada una de las entradas representa un sensor y para simular la PLC se uso un Arduino UNO.
+
+El control automático de niveles en tanques es muy importante en la industria porque ayuda a garantizar que los procesos sean seguros y eficientes. Con este tipo de sistemas se evita que los tanques se desborden o se queden vacíos, lo que podría causar pérdidas de producto, riesgos para los trabajadores y daños en los equipos. Además, permite ahorrar energía y reducir el desgaste de las bombas al encenderse solo cuando es necesario, manteniendo la producción más estable y confiable. También facilita que las empresas cumplan con normas de seguridad y calidad, al mismo tiempo que hace más fácil detectar y resolver fallas sin detener toda la operación.
+
+
