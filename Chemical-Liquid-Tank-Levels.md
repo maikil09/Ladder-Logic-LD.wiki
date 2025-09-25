@@ -131,6 +131,14 @@ En este sistema, el indicador Error (H5) se enciende cuando la lectura de los se
 <img width="642" height="493" alt="image" src="https://github.com/user-attachments/assets/ecb78b92-acab-4d3a-a1ba-e790f721c2b2" />
 </p>
 
+#### Manejo de la animación para que el agua se acumule
+Para el manejo del agua en **codesys** se implemento un poco mas de lógica en el diagrama Ladder para el manejo de colores en la HMI mas específicamente para los rectángulos que simulan en algua. Allí se definieron salidas auxiliares (.ColorVacio, .ColorBajo, .ColorCorrecto) que encienden los indicadores gráficos en la interfaz y lograr que el agua se acumulara y lograr el efecto de que cuando active o desactive los sensores en orden el vaso parezca que se esta llenando y se logre una mejor compresión del funcionamiento.
+
+<p align="center">
+<img width="722" height="495" alt="image" src="https://github.com/user-attachments/assets/295ee263-ed1e-43a4-b580-afbe8a5abc0a" />
+</p>
+
+
 ## Implementación física con Arduino y OpenPLC
 
 ### Materiales
@@ -183,8 +191,9 @@ Con este mape pude programar las entradas para pasar el código de OPEN PLC al a
 |                   | D10 | `%QW0.1` |
 |                   | D11 | `%QW0.2` |
 
-> **Referencia de imagen:** [OpenPLC Project – Arduino Pin Mapping](https://openplcproject.github.io/runtime/arduino/)
+> **Referencia de la Tabla:** [OpenPLC Project – Arduino Pin Mapping](https://openplcproject.github.io/runtime/arduino/)
 
+#### Montaje Físico
 
 
 
