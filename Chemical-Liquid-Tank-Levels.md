@@ -202,11 +202,23 @@ Este montaje permitió validar de manera práctica la lógica desarrollada en Op
 
 ## Video Explicativo
 
-<p align="center">
+El video se encuentra cargado en youtube en el siguiente enlace:
+
 [![Ver el video en YouTube](https://img.youtube.com/vi/YjbO-taO3S0/hqdefault.jpg)](https://www.youtube.com/watch?v=YjbO-taO3S0)
-</p>
 
 ## Referencias
+
+- OpenPLC Project. *Runtime para Arduino*. Disponible en: [https://openplcproject.github.io/runtime/arduino/](https://openplcproject.github.io/runtime/arduino/)  
+
+- SolisPLC. *Ladder Logic Tutorial for PLC Programmers*. Disponible en: [https://www.solisplc.com/tutorials/ladder-logic-tutorial-for-plc-programmers](https://www.solisplc.com/tutorials/ladder-logic-tutorial-for-plc-programmers)  
+
+- InfoPLC. *Introducción a la programación en CODESYS*. Disponible en: [https://www.infoplc.net/descargas/codesys/introduccion-programacion-codesys#:~:text=CoDeSys%20es%20una%20herramienta...](https://www.infoplc.net/descargas/codesys/introduccion-programacion-codesys#:~:text=CoDeSys%20es%20una%20herramienta...)  
+
+- Autonomy Logic. *OpenPLC Overview*. Disponible en: [https://autonomylogic.com/docs/openplc-overview/](https://autonomylogic.com/docs/openplc-overview/)  
+
+- ProtoExpress. *Best Electronic Circuit Design Practices*. Disponible en: [https://www.protoexpress.com/blog/best-electronic-circuit-design-practices/](https://www.protoexpress.com/blog/best-electronic-circuit-design-practices/)  
+
+- CIDEI. *Fundamentos de diseño electrónico*. Disponible en: [https://cidei.net/fundamentos-de-diseno-electronico/](https://cidei.net/fundamentos-de-diseno-electronico/)  
 
 
 
