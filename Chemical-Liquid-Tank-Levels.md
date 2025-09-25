@@ -200,4 +200,9 @@ Este montaje permitió validar de manera práctica la lógica desarrollada en Op
 <img width="478" height="850" alt="image" src="https://github.com/user-attachments/assets/bbd8cc0f-f0e0-4b52-83fb-3895375c54d8" />
 </p>
 
+## Video Explicativo
+
+## Referencias
+
+
 
