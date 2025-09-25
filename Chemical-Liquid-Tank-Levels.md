@@ -202,7 +202,9 @@ Este montaje permitió validar de manera práctica la lógica desarrollada en Op
 
 ## Video Explicativo
 
+<p align="center">
 [![Ver el video en YouTube](https://img.youtube.com/vi/YjbO-taO3S0/hqdefault.jpg)](https://www.youtube.com/watch?v=YjbO-taO3S0)
+</p>
 
 ## Referencias
 
