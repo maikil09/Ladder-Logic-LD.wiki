@@ -31,7 +31,7 @@ para el desarrollo de este trabajo se realizo lo siguiente:
 El objetivo de construir las tablas de verdad es definir para cada combinación de los tres sensores (B1, B2, B3), qué bombillo debe encenderse (H1–H5) para indicar el estado del tanque (vacío, muy bajo, correcto, muy alto) y detectar combinaciones inválidas como “Error”. En otras palabras es el mapa que nos traduce las entradas y salidas y nos da las bases para continuar con el trabajo.
 
 <p align="center">
-    <img width="843" height="227" alt="image" src="https://github.com/user-attachments/assets/21d396dc-35cb-4aac-a2a9-25573843c10e" />
+    <img width="2296" height="652" alt="image" src="https://github.com/user-attachments/assets/8d1e3846-b357-4c45-b1fd-097fb8536e3b" />
 </p>
 
 
